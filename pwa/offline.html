@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e16">
+  <title>Offline | EarnLibr</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #090e16; color: #f4f7fb; font: 1rem/1.6 system-ui, sans-serif; }
+    main { box-sizing: border-box; width: min(90%, 27rem); padding: 2rem; background: #111b2a; border: 1px solid #2b3a4c; border-radius: 1rem; }
+    .brand { color: #b8df9d; font-weight: 800; }
+    h1 { margin: .35rem 0; line-height: 1.2; }
+    p { margin: .75rem 0 1.25rem; color: #aebfd0; }
+    button { border: 0; border-radius: .65rem; padding: .7rem 1.15rem; background: #b8df9d; color: #090e16; font: inherit; font-weight: 750; cursor: pointer; }
+    button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="brand">EarnLibr</span>
+    <h1>You’re offline</h1>
+    <p>Connect to the internet to reopen this page and continue using EarnLibr.</p>
+    <button type="button" id="retry">Try again</button>
+  </main>
+  <script>
+    document.getElementById('retry').addEventListener('click', () => location.reload());
+  </script>
+</body>
+</html>
